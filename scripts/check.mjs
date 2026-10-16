@@ -1,6 +1,6 @@
 // Chequeos de los archivos que carga el agente. Falla (exit 1) si alguno se rompe.
 import { existsSync, readFileSync, readdirSync } from "node:fs";
-import { SALIDA, armar } from "./proyecto.mjs";
+import { SALIDA, armar, construir } from "./proyecto.mjs";
 
 const MAX_AGENTS_MD = 30;
 const MAX_RAMA = 40;
@@ -50,6 +50,15 @@ for (const a of ANCLAS)
 // 6. El archivo del Project está al día con las reglas
 if (!existsSync(SALIDA) || leer(SALIDA) !== armar())
   errores.push(`${SALIDA} desactualizado: corré pnpm build:project y commiteá el resultado`);
+
+// 7. CHANGELOG: la entrada de arriba es la versión y el contenido actuales
+const { semver, hash } = construir();
+const ultima = leer("CHANGELOG.md").match(/^## (\d+\.\d+\.\d+) — (\w+)/m);
+if (!ultima || ultima[1] !== semver || ultima[2] !== hash)
+  errores.push(
+    `CHANGELOG.md debe empezar con "## ${semver} — ${hash} — qué cambió". ` +
+      `Si cambiaste reglas, subí "version" en package.json (mayor: regla de seguridad, menor: rama o comportamiento nuevo, parche: redacción), corré pnpm build:project y anotá la entrada`,
+  );
 
 if (errores.length) {
   console.error("FALLÓ check:\n" + errores.map((e) => `  - ${e}`).join("\n"));

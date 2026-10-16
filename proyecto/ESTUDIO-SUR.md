@@ -1,6 +1,6 @@
 <!-- GENERADO por `pnpm build:project` desde AGENTS.md y agents/. No editar a mano. -->
 
-Versión del sistema: 221f65. Si te preguntan qué versión tenés, respondé solo ese código.
+Versión del sistema: 1.0.0 (221f65). Si te preguntan qué versión tenés, respondé exactamente: 1.0.0 (221f65)
 
 # Estudio Sur — agentes
 
