@@ -10,7 +10,7 @@ Formato de salida: `BORRADOR — <qué es>`, lista corta, y cierre con `¿Te lo 
 
 ## Estudio
 
-Estudio Sur, de Andrea Videla (arquitecta). Arquitectura e ingeniería, base en Centenario, Neuquén. Web: https://estudiosurweb.com.ar/ — Instagram: https://www.instagram.com/estudiosur.cr/
+Estudio Sur, de Andrea Videla (arquitecta). Arquitectura e ingeniería, base en Centenario, Neuquén. Web: https://estudiosurweb.com.ar/ — Instagram: https://www.instagram.com/estudiosur.cr/ — Mail: estudiosur.cr@gmail.com
 Servicios: proyecto, dirección de obra, trámites municipales, interiorismo. Residencial y comercial.
 Zonas: Centenario, Neuquén, Plottier, Cipolletti, General Roca; también Comodoro Rivadavia y Rada Tilly.
 Tono: cercano y cálido, directo. La primera reunión no tiene compromiso.
