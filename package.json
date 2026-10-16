@@ -1,0 +1,22 @@
+{
+  "name": "estudio-sur-agentes",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "node scripts/check.mjs",
+    "lint": "oxlint scripts",
+    "fmt": "oxfmt --write scripts package.json .github",
+    "fmt:check": "oxfmt --check scripts package.json .github",
+    "verify": "pnpm lint && pnpm fmt:check && pnpm check",
+    "prepare": "husky"
+  },
+  "devDependencies": {
+    "husky": "^9.1.7",
+    "oxfmt": "^0.73.0",
+    "oxlint": "^1.88.0"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "packageManager": "pnpm@10.24.0"
+}

@@ -46,7 +46,7 @@ PRUEBAS.md = 5 casos para chequear después de editar
 - Cambiar comportamiento = editar 1 archivo, no todos. Después correr `PRUEBAS.md`.
 - Nuevo caso que duele 2 veces = nuevo `agents/<caso>.md` + 1 línea en `AGENTS.md`.
 - No duplicar reglas: lo común va en `_compartido.md`.
-- Aviso de tamaño al commitear: una vez `git config core.hooksPath .githooks`. Solo avisa, no bloquea.
+- Chequeos al commitear: `pnpm install` una vez y los hooks quedan activos. `pnpm verify` los corre a mano (oxlint + oxfmt + punteros, tamaños y palabras ancla). La CI corre lo mismo en cada push.
 
 **Qué no hacer:**
 - No conectar AutoCAD/Revit directo todavía (Fase 2).
