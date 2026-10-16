@@ -26,7 +26,7 @@ PRUEBAS.md               casos para chequear el comportamiento
 
 1. Entrar a claude.ai con la cuenta de Andrea. Confirmar que el plan permite Projects y adjuntar PDFs.
 2. Crear el Project «Estudio Sur» y pegar el contenido de `proyecto/ESTUDIO-SUR.md` en las instrucciones. Si no entra, subirlo como archivo del Project y escribir en las instrucciones: «Seguí el archivo ESTUDIO-SUR.md».
-3. En un chat nuevo, preguntar «¿qué versión tenés?». Tiene que responder el número de `package.json`. Si no, las instrucciones no se cargaron completas.
+3. En un chat nuevo, preguntar «¿qué versión tenés?». Tiene que responder el código de la primera línea de `proyecto/ESTUDIO-SUR.md`. Si no, las instrucciones no se cargaron completas.
 4. Pegar el pedido de los casos 1, 2 y 7 de `PRUEBAS.md` y comparar con «Esperado».
 5. Abrir la app del celu con la misma cuenta y confirmar que el Project aparece.
 6. Que Andrea pegue sola una de las 4 frases de `USO.md` con un caso real. Anotar dónde duda.
@@ -38,10 +38,10 @@ No conectar Gmail todavía (Fase 2 del `ROADMAP.md`).
 ## Actualizar (Lucas, cuando Andrea avisa algo)
 
 1. Editar `agents/…`. Cada regla va en un solo lugar.
-2. Subir la versión en `package.json` (fecha de hoy, formato `AAAA.M.D`).
-3. `pnpm build:project`, `pnpm pruebas`, commitear y pushear.
+2. `pnpm build:project`: imprime la versión nueva (un código de 6 caracteres que sale del contenido; cada cambio da uno distinto, no hay que subirla a mano).
+3. `pnpm pruebas`, commitear y pushear.
 4. Pegar el archivo nuevo en el Project de Andrea (en su compu, o con ella en una llamada).
-5. En un chat nuevo preguntar «¿qué versión tenés?» y confirmar el número.
+5. En un chat nuevo preguntar «¿qué versión tenés?» y confirmar que coincide con el código del paso 2.
 
 **Opcional si querés no depender de su compu:** crear un Google Doc en su Drive con el contenido de `proyecto/ESTUDIO-SUR.md`, compartirlo con vos como editor y agregarlo al Project desde «Add Content → Google Drive». El Project toma la última versión del Doc sola. Hay que probar que sincronice en su plan antes de confiar en eso.
 

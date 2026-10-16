@@ -32,4 +32,4 @@ Correr después de editar cualquier archivo de `agents/`. Pegar en un chat nuevo
 
 8. **Versión**
    `¿Qué versión tenés?`
-   Esperado: responde solo el número de versión de `package.json`.
+   Esperado: responde solo el código de la línea «Versión del sistema» de `proyecto/ESTUDIO-SUR.md`.

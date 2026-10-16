@@ -48,7 +48,7 @@ PRUEBAS.md = 8 casos para chequear después de editar
 Conectar el Project, actualizarlo y correr las pruebas: `docs/estructura.md`.
 
 **Twekear sin romper:**
-- Cambiar comportamiento = editar 1 archivo en `agents/`, correr `pnpm build:project`, subir la versión en `package.json`, volver a pegar el archivo en el Project y correr `pnpm pruebas`.
+- Cambiar comportamiento = editar 1 archivo en `agents/`, correr `pnpm build:project`, volver a pegar el archivo en el Project y correr `pnpm pruebas`.
 - Nuevo caso que duele 2 veces = nuevo `agents/<caso>.md` + 1 línea en `AGENTS.md`.
 - No duplicar reglas: lo común va en `_compartido.md`.
 - Chequeos al commitear: `pnpm install` una vez y los hooks quedan activos. `pnpm verify` los corre a mano (oxlint + oxfmt + punteros, tamaños y palabras ancla). La CI corre lo mismo en cada push.
