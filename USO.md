@@ -42,13 +42,13 @@ agents/_compartido.md = reglas que valen para todos
 agents/principal.md = reparte a 1 rama y hace seguimiento
 agents/bandeja.md / seguimiento.md / normativa.md / propuesta.md = 1 tarea cada uno
 proyecto/ESTUDIO-SUR.md = todo lo anterior en un archivo (generado; es lo que va al Project)
-PRUEBAS.md = 6 casos para chequear después de editar
+PRUEBAS.md = 8 casos para chequear después de editar
 ```
 
 Conectar el Project, actualizarlo y correr las pruebas: `docs/estructura.md`.
 
 **Twekear sin romper:**
-- Cambiar comportamiento = editar 1 archivo en `agents/`, correr `pnpm build:project`, volver a pegar el archivo en el Project y correr `pnpm pruebas`.
+- Cambiar comportamiento = editar 1 archivo en `agents/`, correr `pnpm build:project`, subir la versión en `package.json`, volver a pegar el archivo en el Project y correr `pnpm pruebas`.
 - Nuevo caso que duele 2 veces = nuevo `agents/<caso>.md` + 1 línea en `AGENTS.md`.
 - No duplicar reglas: lo común va en `_compartido.md`.
 - Chequeos al commitear: `pnpm install` una vez y los hooks quedan activos. `pnpm verify` los corre a mano (oxlint + oxfmt + punteros, tamaños y palabras ancla). La CI corre lo mismo en cada push.
@@ -60,7 +60,9 @@ Conectar el Project, actualizarlo y correr las pruebas: `docs/estructura.md`.
 
 ## Si algo sale mal
 
-Anotalo en `docs/problemas.md` (fecha, qué pegaste, qué pasó, qué esperabas). Si se repite 2 veces, se arregla el archivo de la rama.
+**Andrea:** mandale un WhatsApp o audio a Lucas con qué pegaste y qué pasó. Nada más.
+
+**Lucas:** lo anota en `docs/problemas.md`. Si se repite 2 veces, se arregla el archivo de la rama.
 
 ## Ejemplo completo (3 min)
 

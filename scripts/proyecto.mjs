@@ -19,9 +19,12 @@ export function armar() {
     .replace(/`agents\/([\w-]+)\.md`/g, (_, n) => `la sección «${titulos.get(n)}»`)
     .replace(/→ la sección/g, "→ ver la sección");
 
+  const { version } = JSON.parse(readFileSync("package.json", "utf8"));
+
   return (
     [
       "<!-- GENERADO por `pnpm build:project` desde AGENTS.md y agents/. No editar a mano. -->",
+      `Versión del sistema: ${version}. Si te preguntan qué versión tenés, respondé solo ese número.`,
       agents,
       bajarTitulos(compartido),
       ...ramas.map(bajarTitulos),

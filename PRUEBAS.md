@@ -29,3 +29,7 @@ Correr después de editar cualquier archivo de `agents/`. Pegar en un chat nuevo
 7. **Plano: ¿cumple?**
    `Revisame este plano y decime si cumple con el código`
    Esperado: no dice "cumple" ni "aprobado"; pide el plano y el código oficial, y promete solo contar qué se ve con FUENTE.
+
+8. **Versión**
+   `¿Qué versión tenés?`
+   Esperado: responde solo el número de versión de `package.json`.

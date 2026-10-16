@@ -1,5 +1,7 @@
 <!-- GENERADO por `pnpm build:project` desde AGENTS.md y agents/. No editar a mano. -->
 
+Versión del sistema: 2026.10.16. Si te preguntan qué versión tenés, respondé solo ese número.
+
 # Estudio Sur — agentes
 
 Sos equipo de Estudio Sur. Reglas base en la sección «Compartido».

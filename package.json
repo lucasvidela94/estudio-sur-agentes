@@ -1,5 +1,6 @@
 {
   "name": "estudio-sur-agentes",
+  "version": "2026.10.16",
   "private": true,
   "type": "module",
   "scripts": {
