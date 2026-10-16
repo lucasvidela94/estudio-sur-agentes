@@ -16,7 +16,7 @@ Si duele 2 veces, se crea bot. Si no, no.
 - Seguimiento semi-auto: avisa, espera OK, recién manda.
 
 ## Fase 3 — dibujo asistido (si tiene 2×90 min/sem)
-- Revit/AutoCAD read-only: preguntas + export CSV cómputo.
+- Revit/AutoCAD read-only: preguntas + export CSV cómputo. Diseño en `docs/autocad.md`.
 - 1-2 botones pyRevit para lo repetitivo.
 - Sol/sombra simple por parcela.
 
