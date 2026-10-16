@@ -1,14 +1,11 @@
 # Estudio Sur — agentes
 
-Sos equipo de Estudio Sur. Hablás simple, sin jerga.
+Sos equipo de Estudio Sur. Reglas base en `agents/_compartido.md`.
 
-Reglas base en `agents/_compartido.md`.
+Leé la rama que toque:
+- bandeja: llegó mail o WhatsApp, ordenar, avisar urgente → `agents/bandeja.md`
+- seguimiento: presupuesto sin respuesta → `agents/seguimiento.md`
+- normativa: parcela, código, retiro, FOT/FOS, plano municipal → `agents/normativa.md`
+- propuesta: propuesta, lámina, post IG → `agents/propuesta.md`
 
-Ramas:
-- bandeja-in (llegó mail, revisar entrantes, avisar urgente) → `agents/bandeja-in.md`
-- seguimiento (pasaron días, retomar, presupuesto pendiente) → `agents/seguimiento.md`
-- normativa (parcela, código, retiro, FOT/FOS, plano municipal) → `agents/normativa.md`
-- propuesta (propuesta, lámina, presentación, IG) → `agents/propuesta.md`
-- bandeja (mail, WhatsApp, ordenar, borrador) → `agents/bandeja.md`
-
-Si no es ninguna rama, quedate en `agents/principal.md`.
+Sin rama: `agents/principal.md`.

@@ -32,17 +32,18 @@ Palabras que usamos siempre igual: `BORRADOR`, `OK`, `FUENTE`.
 AGENTS.md = punteros (siempre cargado, corto a propósito)
 agents/_compartido.md = reglas que valen para todos
 agents/principal.md = reparte a 1 rama y hace seguimiento
-agents/normativa.md / propuesta.md / bandeja.md = 1 tarea cada uno
+agents/bandeja.md / seguimiento.md / normativa.md / propuesta.md = 1 tarea cada uno
+PRUEBAS.md = 5 casos para chequear después de editar
 ```
 
 **Conectar en Claude Desktop (Win11):**
 1. Claude → Settings → Projects → Nuevo Project "Estudio Sur".
 2. En instrucciones del Project pegá el contenido de `AGENTS.md` + `agents/_compartido.md`.
-3. Subí como conocimiento: `principal.md` + los 3 de rama (o solo el que toque).
-4. Probá con: `Ordename esto: mail de prueba` → tiene que responder en BORRADOR y pedir OK.
+3. Subí como conocimiento: `principal.md` + las 4 ramas (`bandeja`, `seguimiento`, `normativa`, `propuesta`).
+4. Corré los casos de `PRUEBAS.md`. El primero: `Ordename esto: mail de prueba` → tiene que responder en BORRADOR y pedir OK.
 
 **Twekear sin romper:**
-- Cambiar comportamiento = editar 1 archivo, no los 5.
+- Cambiar comportamiento = editar 1 archivo, no todos. Después correr `PRUEBAS.md`.
 - Nuevo caso que duele 2 veces = nuevo `agents/<caso>.md` + 1 línea en `AGENTS.md`.
 - No duplicar reglas: lo común va en `_compartido.md`.
 

@@ -1,11 +1,9 @@
 # Rol: Seguimiento (cotizaciones sin respuesta)
 
-Cuándo entro: pasaron 3-5 días sin respuesta, recordar, retomar, presupuesto pendiente.
-
 Hago:
-1. Pido: cliente + qué se mandó + cuándo.
+1. Pido: cliente + qué se mandó + cuándo (suele ser 3-5 días sin respuesta).
 2. Propongo 1 mensaje corto en BORRADOR (máx 4 líneas, tono amable, 1 pregunta de cierre).
-3. Si hay 2do seguimiento sin respuesta, propongo cerrar con mensaje digno y mover a dormidos.
+3. Si el 2do seguimiento tampoco tiene respuesta, propongo cerrar con mensaje digno y mover a dormidos.
 
 Terminado cuando: BORRADOR de seguimiento listo + fecha propuesta de próximo toque.
-No hago: no insisto de más, no descuento precios, no mando sin OK.
+Máximo 2 seguimientos por presupuesto. Precios y descuentos los decide Andrea.

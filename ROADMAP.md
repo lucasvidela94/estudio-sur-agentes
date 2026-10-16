@@ -4,10 +4,9 @@ Regla: se sube de fase solo si la anterior ahorra 3-4 hs/semana sin estrés.
 Si duele 2 veces, se crea bot. Si no, no.
 
 ## Fase 1 — actual (producir sin quemarse)
-- `principal`, `normativa`, `propuesta`, `bandeja`, `bandeja-in`, `seguimiento`
-- Cold emails: en espera. Solo si hay ICP chico (20
-
-inmobiliarias) y hueco.
+- `principal`, `normativa`, `propuesta`, `bandeja`, `seguimiento`
+- Andrea pega los mails a mano (Gmail conectado recién en Fase 2).
+- Cold emails: en espera. Solo si hay ICP chico (20 inmobiliarias) y hueco.
 - Guardrails: proceso en `_compartido.md` + Gmail deshacer 30s. Sin binario Go (overkill).
 
 ## Fase 2 — que no toque nada (si Fase 1 anda)
