@@ -46,6 +46,7 @@ PRUEBAS.md = 5 casos para chequear después de editar
 - Cambiar comportamiento = editar 1 archivo, no todos. Después correr `PRUEBAS.md`.
 - Nuevo caso que duele 2 veces = nuevo `agents/<caso>.md` + 1 línea en `AGENTS.md`.
 - No duplicar reglas: lo común va en `_compartido.md`.
+- Aviso de tamaño al commitear: una vez `git config core.hooksPath .githooks`. Solo avisa, no bloquea.
 
 **Qué no hacer:**
 - No conectar AutoCAD/Revit directo todavía (Fase 2).

@@ -1,0 +1,18 @@
+#!/usr/bin/env bash
+# Avisa (no bloquea) si un archivo que carga el agente crece de más.
+# Activar una vez: git config core.hooksPath .githooks
+
+check() {
+  file=$1 max=$2
+  [ -f "$file" ] || return 0
+  lines=$(wc -l < "$file")
+  [ "$lines" -le "$max" ] || echo "AVISO: $file tiene $lines líneas (tope sugerido: $max). ¿Se puede podar o mover a un doc?"
+}
+
+check AGENTS.md 30
+check agents/_compartido.md 40
+for f in agents/*.md; do
+  [ "$f" = agents/_compartido.md ] || check "$f" 40
+done
+
+exit 0
