@@ -23,10 +23,14 @@ Abrí Claude (app o web) y pegá una de estas 4, tal cual:
 
 **Modo compu (Win11, 2×90 min/semana):**
 Revit/AutoCAD como siempre + Claude al lado solo para textos y listas.
-Claude no te toca el plano por ahora.
+Es el mismo Project y las mismas 4 frases que en el celu: se ve igual en la app del celu y en Claude Desktop.
+
+**Para que Claude mire un plano:** exportalo a PDF (o sacale captura) y adjuntalo en el chat. Claude lo lee y te cuenta qué ve y qué falta confirmar con FUENTE. No lo modifica y nunca dice «cumple» o «aprobado»: eso lo dice la muni.
 
 **Regla del papelito:**
 > Nada sale a cliente o muni sin que yo lo lea. Sin mi OK queda en BORRADOR.
+
+**Un pedido = un chat nuevo.** Si seguís con el mismo tema (corregir el BORRADOR), seguí en el mismo chat.
 
 Palabras que usamos siempre igual: `BORRADOR`, `OK`, `FUENTE`.
 
@@ -37,17 +41,14 @@ AGENTS.md = punteros (siempre cargado, corto a propósito)
 agents/_compartido.md = reglas que valen para todos
 agents/principal.md = reparte a 1 rama y hace seguimiento
 agents/bandeja.md / seguimiento.md / normativa.md / propuesta.md = 1 tarea cada uno
-PRUEBAS.md = 5 casos para chequear después de editar
+proyecto/ESTUDIO-SUR.md = todo lo anterior en un archivo (generado; es lo que va al Project)
+PRUEBAS.md = 6 casos para chequear después de editar
 ```
 
-**Conectar en Claude Desktop (Win11):**
-1. Claude → Settings → Projects → Nuevo Project "Estudio Sur".
-2. En instrucciones del Project pegá el contenido de `AGENTS.md` + `agents/_compartido.md`.
-3. Subí como conocimiento: `principal.md` + las 4 ramas (`bandeja`, `seguimiento`, `normativa`, `propuesta`).
-4. Corré los casos de `PRUEBAS.md`. El primero: `Ordename esto: mail de prueba` → tiene que responder en BORRADOR y pedir OK.
+Conectar el Project, actualizarlo y correr las pruebas: `docs/estructura.md`.
 
 **Twekear sin romper:**
-- Cambiar comportamiento = editar 1 archivo, no todos. Después correr `PRUEBAS.md`.
+- Cambiar comportamiento = editar 1 archivo en `agents/`, correr `pnpm build:project`, volver a pegar el archivo en el Project y correr `pnpm pruebas`.
 - Nuevo caso que duele 2 veces = nuevo `agents/<caso>.md` + 1 línea en `AGENTS.md`.
 - No duplicar reglas: lo común va en `_compartido.md`.
 - Chequeos al commitear: `pnpm install` una vez y los hooks quedan activos. `pnpm verify` los corre a mano (oxlint + oxfmt + punteros, tamaños y palabras ancla). La CI corre lo mismo en cada push.

@@ -7,6 +7,8 @@
     "lint": "oxlint scripts",
     "fmt": "oxfmt --write scripts package.json .github",
     "fmt:check": "oxfmt --check scripts package.json .github",
+    "build:project": "node scripts/build-project.mjs",
+    "pruebas": "node scripts/pruebas.mjs",
     "verify": "pnpm lint && pnpm fmt:check && pnpm check",
     "prepare": "husky"
   },

@@ -1,5 +1,6 @@
 // Chequeos de los archivos que carga el agente. Falla (exit 1) si alguno se rompe.
 import { existsSync, readFileSync, readdirSync } from "node:fs";
+import { SALIDA, armar } from "./proyecto.mjs";
 
 const MAX_AGENTS_MD = 30;
 const MAX_RAMA = 40;
@@ -45,6 +46,10 @@ const compartido = leer("agents/_compartido.md");
 for (const a of ANCLAS)
   if (!new RegExp(`\\b${a}\\b`).test(compartido))
     errores.push(`agents/_compartido.md perdió la palabra ancla ${a}`);
+
+// 6. El archivo del Project está al día con las reglas
+if (!existsSync(SALIDA) || leer(SALIDA) !== armar())
+  errores.push(`${SALIDA} desactualizado: corré pnpm build:project y commiteá el resultado`);
 
 if (errores.length) {
   console.error("FALLÓ check:\n" + errores.map((e) => `  - ${e}`).join("\n"));
