@@ -30,7 +30,17 @@ for (const m of leer("CLAUDE.md").matchAll(/^@(\S+)/gm))
 for (const f of ramas)
   if (!punteros.includes(`agents/${f}`)) errores.push(`agents/${f} no está en AGENTS.md`);
 
-// 4. Palabras ancla presentes en las reglas compartidas
+// 4. Ningún .md del repo menciona un archivo que no existe
+const docs = [
+  ...readdirSync(".").filter((f) => f.endsWith(".md")),
+  ...readdirSync("docs").map((f) => `docs/${f}`),
+  ...ramas.map((f) => `agents/${f}`),
+];
+for (const doc of docs)
+  for (const m of leer(doc).matchAll(/`((?:agents|docs)\/[\w.-]+\.md|[A-Z_]+\.md)`/g))
+    if (!existsSync(m[1])) errores.push(`${doc} menciona ${m[1]}, que no existe`);
+
+// 5. Palabras ancla presentes en las reglas compartidas
 const compartido = leer("agents/_compartido.md");
 for (const a of ANCLAS)
   if (!new RegExp(`\\b${a}\\b`).test(compartido))

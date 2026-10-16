@@ -3,7 +3,7 @@
 ## Para Andrea — 2 modos, sin aprender nada
 
 **Modo celu (con el nene, 10 min):**
-Abrí Claude (app o web) y pegá una de estas 3, tal cual:
+Abrí Claude (app o web) y pegá una de estas 4, tal cual:
 
 1. Bandeja
 `Ordename esto: [pegá mails o mensajes]`
@@ -11,11 +11,15 @@ Abrí Claude (app o web) y pegá una de estas 3, tal cual:
 
 2. Parcela
 `Parcela en [dirección, ciudad]: [adjuntá PDF o link de la muni]`
-→ Te devuelve checklist corto con FUENTE por ítem. Sin FUENTE, te pregunta.
+→ Te devuelve checklist corto con FUENTE por ítem. Sin documento oficial te dice "no puedo confirmar" y te pide el PDF.
 
 3. Propuesta
 `Armame propuesta para [nombre]: quiere [qué quiere], fotos: [adjuntá si hay]`
 → Te devuelve texto para WhatsApp en BORRADOR. Nada se manda solo.
+
+4. Seguimiento
+`Seguimiento a [nombre]: le mandé [qué] hace [cuántos días]`
+→ Te devuelve un mensaje corto en BORRADOR y cuándo volver a escribirle.
 
 **Modo compu (Win11, 2×90 min/semana):**
 Revit/AutoCAD como siempre + Claude al lado solo para textos y listas.
@@ -53,7 +57,13 @@ PRUEBAS.md = 5 casos para chequear después de editar
 - No rutinas automáticas que manden cosas solas.
 - No prometer FOT/FOS/retiros sin PDF oficial.
 
+## Si algo sale mal
+
+Anotalo en `docs/problemas.md` (fecha, qué pegaste, qué pasó, qué esperabas). Si se repite 2 veces, se arregla el archivo de la rama.
+
 ## Ejemplo completo (3 min)
+
+**Ejemplo inventado: los números no son de ningún código real.**
 
 Andrea pega:
 `Parcela en Calle X 123, Centenario: https://...codigo-urbano.pdf`
