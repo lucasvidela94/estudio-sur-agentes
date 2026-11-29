@@ -41,7 +41,7 @@ Pasos completos y primer día con Andrea: `docs/estructura.md`.
 
 - Nada sale a cliente o muni sin OK de Andrea; todo queda en BORRADOR.
 - Cada dato de norma lleva FUENTE; sin FUENTE, «no puedo confirmar».
-- Planos solo lectura. Las rutinas que mandan cosas solas no entran antes de la Fase 5.
+- Los planos de Andrea no se tocan. Para dibujar: propuesta con vista previa, OK de Andrea y siempre en una copia. Las rutinas que mandan cosas solas no entran antes de la Fase 5.
 - Datos de clientes nunca al repo (`trabajos/` está ignorada).
 
 Qué sigue y cuándo: `ROADMAP.md`.

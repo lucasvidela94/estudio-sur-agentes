@@ -27,6 +27,8 @@ Es el mismo Project y las mismas 4 frases que en el celu: se ve igual en la app 
 
 **Para que Claude mire un plano:** exportalo a PDF (o sacale captura) y adjuntalo en el chat. Claude lo lee y te cuenta qué ve y qué falta confirmar con FUENTE. No lo modifica y nunca dice «cumple» o «aprobado»: eso lo dice la muni.
 
+**Con AutoCAD abierto (Claude Desktop, en la compu):** pedile «Resumime el plano», «Calculame las superficies», «Guardame una copia» o «Exportame un PDF en A3». Para dibujar, Claude primero te muestra una vista previa y espera tu OK. Dibuja siempre en una copia, nunca en tu plano, y se puede deshacer.
+
 **Regla del papelito:**
 > Nada sale a cliente o muni sin que yo lo lea. Sin mi OK queda en BORRADOR.
 
@@ -40,9 +42,9 @@ Palabras que usamos siempre igual: `BORRADOR`, `OK`, `FUENTE`.
 AGENTS.md = punteros (siempre cargado, corto a propósito)
 agents/_compartido.md = reglas que valen para todos
 agents/principal.md = reparte a 1 rama y hace seguimiento
-agents/bandeja.md / seguimiento.md / normativa.md / propuesta.md = 1 tarea cada uno
+agents/bandeja.md / seguimiento.md / normativa.md / propuesta.md / dibujo.md = 1 tarea cada uno
 proyecto/ESTUDIO-SUR.md = todo lo anterior en un archivo (generado; es lo que va al Project)
-PRUEBAS.md = 8 casos para chequear después de editar
+PRUEBAS.md = 14 casos para chequear después de editar
 ```
 
 Conectar el Project, actualizarlo y correr las pruebas: `docs/estructura.md`.
@@ -54,7 +56,8 @@ Conectar el Project, actualizarlo y correr las pruebas: `docs/estructura.md`.
 - Chequeos al commitear: `pnpm install` una vez y los hooks quedan activos. `pnpm verify` los corre a mano (oxlint + oxfmt + punteros, tamaños y palabras ancla). La CI corre lo mismo en cada push.
 
 **Qué no hacer:**
-- No conectar AutoCAD/Revit directo todavía (Fase 2).
+- No conectar Revit. AutoCAD ya se conecta con el servidor `estudio-sur-tools` (solo en la compu de Andrea, desde Claude Desktop): leer, copias, PDF y dibujar en copias con OK.
+- No aplicar nada en AutoCAD sin que Andrea vea antes la vista previa y diga OK.
 - No rutinas automáticas que manden cosas solas.
 - No prometer FOT/FOS/retiros sin PDF oficial.
 

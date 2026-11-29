@@ -3,7 +3,7 @@ import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
 
 export const SALIDA = "proyecto/ESTUDIO-SUR.md";
-const ORDEN = ["principal", "bandeja", "seguimiento", "normativa", "propuesta"];
+const ORDEN = ["principal", "bandeja", "seguimiento", "normativa", "propuesta", "dibujo"];
 
 const leer = (f) => readFileSync(f, "utf8").trimEnd();
 const bajarTitulos = (txt) => txt.replace(/^(#+ )/gm, "#$1");
