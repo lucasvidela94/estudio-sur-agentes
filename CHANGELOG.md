@@ -2,6 +2,9 @@
 
 Cada versión lleva su código (hash del contenido). La entrada de arriba tiene que coincidir con `package.json` y con el archivo del Project (`pnpm check` lo verifica).
 
+## 2.3.1 — 04c066 — Pisos de Revit
+La regla 3 nombra también `pisos_revit` (estudio-sur-tools 0.6.0), para modelos sin habitaciones. Sigue siendo solo lectura.
+
 ## 2.3.0 — 7fb109 — Lectura de modelos de Revit
 La regla 3 suma los modelos de Revit: se leen (`resumen_modelo`, `habitaciones_revit`, de estudio-sur-tools 0.5.0) y nada se escribe en ellos. La rama `dibujo` los incluye al leer. Caso 18 en `PRUEBAS.md`: pedir un muro nuevo en Revit se rechaza.
 
