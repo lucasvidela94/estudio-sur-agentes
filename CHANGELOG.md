@@ -2,6 +2,9 @@
 
 Cada versión lleva su código (hash del contenido). La entrada de arriba tiene que coincidir con `package.json` y con el archivo del Project (`pnpm check` lo verifica).
 
+## 2.3.0 — 7fb109 — Lectura de modelos de Revit
+La regla 3 suma los modelos de Revit: se leen (`resumen_modelo`, `habitaciones_revit`, de estudio-sur-tools 0.5.0) y nada se escribe en ellos. La rama `dibujo` los incluye al leer. Caso 18 en `PRUEBAS.md`: pedir un muro nuevo en Revit se rechaza.
+
 ## 2.2.2 — 1eb899 — El nombre del proyecto de Claude es la obra
 Un proyecto de Claude con nombre de obra («ledesma») se toma como la obra, sin pegar instrucciones por proyecto. Las reglas se cargan una sola vez desde el archivo global de instrucciones de la PC, que importa este archivo.
 
