@@ -2,6 +2,9 @@
 
 Cada versión lleva su código (hash del contenido). La entrada de arriba tiene que coincidir con `package.json` y con el archivo del Project (`pnpm check` lo verifica).
 
+## 2.2.2 — 1eb899 — El nombre del proyecto de Claude es la obra
+Un proyecto de Claude con nombre de obra («ledesma») se toma como la obra, sin pegar instrucciones por proyecto. Las reglas se cargan una sola vez desde el archivo global de instrucciones de la PC, que importa este archivo.
+
 ## 2.2.1 — 0c2c2f — El Project dice cuál es la obra
 Si las instrucciones de un Project dicen «Este proyecto es: X», Claude abre ese proyecto en su primer mensaje y arranca con dónde quedaron y qué sigue. Así Andrea crea una sección por obra y todos sus chats quedan relacionados sin nombrar nada.
 
