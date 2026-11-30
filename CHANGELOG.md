@@ -2,6 +2,9 @@
 
 Cada versión lleva su código (hash del contenido). La entrada de arriba tiene que coincidir con `package.json` y con el archivo del Project (`pnpm check` lo verifica).
 
+## 2.1.1 — d7703b — Memoria: un solo proyecto fijo
+Probando engram dentro de Claude Desktop apareció que un proyecto nuevo no se crea nombrándolo. La regla 5 usa ahora un único proyecto, `estudio-sur`, y distingue a cada cliente por título y `topic_key`.
+
 ## 2.1.0 — 0b1b53 — Memoria de proyectos
 Regla 5: cada cliente u obra es un proyecto; al nombrarlo se busca su estado con `mem_context` y se retoma; se guardan en silencio decisiones y pendientes (sin DNI, CBU, claves ni mails completos) y se avisa en una línea. Sin herramientas `mem_*` no cambia nada. La memoria es el módulo engram, local en la PC de Andrea. Casos 15 a 17 en `PRUEBAS.md`.
 

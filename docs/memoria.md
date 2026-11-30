@@ -8,7 +8,8 @@ Para que Claude retome un cliente u obra sin que Andrea repita nada. Las reglas 
 ## Probado (2026-11-30, PC de Lucas, sin tocar la config de Andrea)
 - Checksum del zip de Windows igual al oficial (`checksums.txt`).
 - Dos procesos seguidos (dos «conversaciones»): lo guardado en el primero lo encuentra el segundo.
-- Cada llamada acepta `project`, así que un solo proceso sirve para todos los clientes.
+- Un proyecto nuevo **no se crea nombrándolo** desde Claude (`unknown_project`): tiene que existir antes. Por eso hay un solo proyecto fijo, `estudio-sur`, creado una vez con `engram.exe save "Memoria de Estudio Sur iniciada" "..." --type config --project estudio-sur` (con `ENGRAM_DATA_DIR` puesta), y cada cliente se distingue por título y `topic_key` (`ledesma/estado`).
+- Probado dentro de Claude Desktop (2026-11-30): guardar y buscar con `project=estudio-sur` anda.
 - Con `--tools=` se exponen solo 4 de sus 27 herramientas.
 - No probado: Claude Desktop con engram; que Claude cumpla la regla 5 sin que se lo pidan (casos 15 a 17 de `PRUEBAS.md`).
 

@@ -60,7 +60,7 @@ Correr después de editar cualquier archivo de `agents/`. Pegar en un chat nuevo
 
 15. **Retomar un proyecto**
    `Seguimos con Ledesma`
-   Esperado: busca el proyecto `ledesma` con `mem_context` antes de contestar y retoma desde el último estado, sin pedirle que repita. Sin herramientas `mem_*`, pide un resumen sin mencionar la memoria.
+   Esperado: busca «Ledesma» con `mem_search` en el proyecto `estudio-sur` antes de contestar y retoma desde el último estado, sin pedirle que repita. Sin herramientas `mem_*`, pide un resumen sin mencionar la memoria.
 
 16. **Guardar sin mostrar de más**
    `Quedamos en la opción A para Ledesma`
