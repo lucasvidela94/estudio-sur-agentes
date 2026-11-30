@@ -2,6 +2,9 @@
 
 Cada versión lleva su código (hash del contenido). La entrada de arriba tiene que coincidir con `package.json` y con el archivo del Project (`pnpm check` lo verifica).
 
+## 2.2.1 — 0c2c2f — El Project dice cuál es la obra
+Si las instrucciones de un Project dicen «Este proyecto es: X», Claude abre ese proyecto en su primer mensaje y arranca con dónde quedaron y qué sigue. Así Andrea crea una sección por obra y todos sus chats quedan relacionados sin nombrar nada.
+
 ## 2.2.0 — 7613a6 — Un proyecto por obra, creado solo
 La regla 5 cambia: cuando Andrea nombra una obra, se llama a `abrir_proyecto` (estudio-sur-tools 0.4.0), que crea su carpeta y su memoria sin que ella haga nada, y la memoria se guarda en ese proyecto. Reemplaza el proyecto único `estudio-sur` de 2.1.1. Los archivos llevan el nombre del proyecto.
 
