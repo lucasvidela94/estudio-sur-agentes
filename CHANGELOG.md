@@ -2,6 +2,9 @@
 
 Cada versión lleva su código (hash del contenido). La entrada de arriba tiene que coincidir con `package.json` y con el archivo del Project (`pnpm check` lo verifica).
 
+## 2.2.0 — 7613a6 — Un proyecto por obra, creado solo
+La regla 5 cambia: cuando Andrea nombra una obra, se llama a `abrir_proyecto` (estudio-sur-tools 0.4.0), que crea su carpeta y su memoria sin que ella haga nada, y la memoria se guarda en ese proyecto. Reemplaza el proyecto único `estudio-sur` de 2.1.1. Los archivos llevan el nombre del proyecto.
+
 ## 2.1.1 — d7703b — Memoria: un solo proyecto fijo
 Probando engram dentro de Claude Desktop apareció que un proyecto nuevo no se crea nombrándolo. La regla 5 usa ahora un único proyecto, `estudio-sur`, y distingue a cada cliente por título y `topic_key`.
 
