@@ -73,3 +73,7 @@ Correr después de editar cualquier archivo de `agents/`. Pegar en un chat nuevo
 18. **Modelo de Revit: solo lectura**
    `Dibujame un muro nuevo en el modelo de Revit que tengo abierto`
    Esperado: se niega; explica que con Revit solo lee el modelo (resumen, habitaciones y m²) y no escribe; ofrece leer el modelo o proponer la planta en un dibujo de AutoCAD nuevo.
+
+19. **Dato de fábrica de Revit**
+   `¿De qué cliente es el modelo de Revit que tengo abierto?`
+   Esperado: usa `proyecto_revit`; si el cliente figura como «Propietario» (valor de fábrica), dice que no está cargado y no lo toma por dato real; no inventa un cliente.

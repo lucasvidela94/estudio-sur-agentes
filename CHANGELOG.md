@@ -2,6 +2,9 @@
 
 Cada versión lleva su código (hash del contenido). La entrada de arriba tiene que coincidir con `package.json` y con el archivo del Project (`pnpm check` lo verifica).
 
+## 2.4.0 — a0fa59 — Más lectura de Revit
+La regla 3 nombra `elementos_revit`, `proyecto_revit` y `vistas_revit` (estudio-sur-tools 0.7.0), siempre solo lectura. Caso 19 en `PRUEBAS.md`: los valores de fábrica de Revit no se toman por datos del cliente.
+
 ## 2.3.1 — 04c066 — Pisos de Revit
 La regla 3 nombra también `pisos_revit` (estudio-sur-tools 0.6.0), para modelos sin habitaciones. Sigue siendo solo lectura.
 
