@@ -2,6 +2,9 @@
 
 Cada versión lleva su código (hash del contenido). La entrada de arriba tiene que coincidir con `package.json` y con el archivo del Project (`pnpm check` lo verifica).
 
+## 2.1.0 — 0b1b53 — Memoria de proyectos
+Regla 5: cada cliente u obra es un proyecto; al nombrarlo se busca su estado con `mem_context` y se retoma; se guardan en silencio decisiones y pendientes (sin DNI, CBU, claves ni mails completos) y se avisa en una línea. Sin herramientas `mem_*` no cambia nada. La memoria es el módulo engram, local en la PC de Andrea. Casos 15 a 17 en `PRUEBAS.md`.
+
 ## 2.0.0 — 203553 — Dibujo en AutoCAD con OK (cambia una regla de seguridad)
 Rama nueva `dibujo`. La regla 3 cambia: los planos de Andrea siguen sin tocarse, pero ahora se puede dibujar con las herramientas de AutoCAD si se propone primero, ella ve la vista previa y da su OK, y siempre en una copia (antes: solo lectura). Casos 9 a 14 en `PRUEBAS.md`: dibujar sin vista previa, limpiar sin OK, pisar el original, comando libre, sin herramientas conectadas y apuro que no salta el OK. Las herramientas viven en el repo privado `estudio-sur-tools`.
 
